@@ -1,0 +1,28 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Testing
+.pytest_cache/
+
+# ChromaDB
+chroma_db/
+chroma_data/
+
+# Streamlit
+.streamlit/
+
+# Temporary uploaded files
+_upload_*
+
+# Environment variables and secrets
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db

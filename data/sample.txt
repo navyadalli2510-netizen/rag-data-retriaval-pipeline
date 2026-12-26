@@ -1,0 +1,11 @@
+Retrieval-Augmented Generation combines information retrieval with language generation. A retrieval system searches a collection of documents and selects relevant passages for a user query.
+
+Vector databases store numerical representations called embeddings. An embedding model converts text into vectors so that semantically similar text can be found even when the exact words are different.
+
+Similarity search compares a query embedding with stored document embeddings and returns the nearest matches. A distance score measures how far two vectors are apart. The meaning and scale of a distance depend on the distance metric.
+
+Maximum Marginal Relevance, also called MMR, balances relevance and diversity. It selects passages that are relevant to the query while avoiding results that repeat the same information.
+
+Metadata filtering restricts retrieval to records with selected attributes such as a source filename, document category, or publication year. Keyword search finds text containing a specified word or phrase.
+
+A data retrieval pipeline commonly includes query processing, query embedding, vector search, optional filtering, ranking, and returning the selected text chunks to a downstream language model.
